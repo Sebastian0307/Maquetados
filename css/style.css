@@ -1,0 +1,58 @@
+header {
+    background-color: #a0525c;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    color: white;
+}
+
+nav {
+    background-color: #4682b4; 
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+}
+
+article {
+    background-color: #5f9ea0;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+}
+
+section {
+    background-color: #2f4f4f;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+aside {
+    background-color: #cd853f; 
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    width: 40%;
+    margin-left: 20px;
+}
+
+footer {
+    background-color: #6a5acd;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    color: white;
+}
+

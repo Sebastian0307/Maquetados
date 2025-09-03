@@ -1,0 +1,57 @@
+header{
+    background: #6822c9;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+nav{
+    background: #1982c4;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.sec1{
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+}
+
+aside{
+    background: #ff595e;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    width: 50%;
+}
+
+article{
+    background: #8ac926;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    width: 50%;
+    margin-left: 20px;
+}
+
+.sec2{
+    background: #ffca3a;
+    margin-top: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    color: rgb(255, 255, 255);
+}
+
+footer{
+    background: #6a4c93;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+}
